@@ -31,3 +31,4 @@ Things you may want to cover:
 ∞ % rake db:migrate
 # bob
 # BoB
+# bob
