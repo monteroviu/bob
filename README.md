@@ -30,3 +30,4 @@ Things you may want to cover:
 % gem install bundler:2.2.28
 ∞ % rake db:migrate
 # bob
+# BoB
